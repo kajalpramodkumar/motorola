@@ -1,2 +1,2 @@
-# motorola
-AI chatbox for student internship project using python and flask 
+# AI agent for cyber incident response 
+Autonomous AI system for cyber incident handling
